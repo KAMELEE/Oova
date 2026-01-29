@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVA | هندسة الأثر المستدام - الشريك الاستراتيجي لرؤية 2030</title>
+    
+    <!-- الخطوط والمكتبات العالمية -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        :root {
+            --ova-dark: #1A3C34; 
+            --ova-teal: #62C4B3;  
+            --text-gray: #4A4A4A;
+            --bg-creme: #FBFBFA;
+        }
+
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: var(--bg-creme);
+            color: var(--ova-dark);
+            margin: 0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Luxury Header --- */
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,0,0,0.03);
+            transition: all 0.5s ease;
+        }
+
+        /* --- Hero Optimization for Laptop --- */
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+        }
+
+        .mega-title {
+            font-size: clamp(2.5rem, 7vw, 7rem);
+            line-height: 1; font-weight: 800;
+            letter-spacing: -0.04em; color: var(--ova-dark);
+        }
+
+        /* --- Marquee (Trust Section) --- */
+        .marquee { overflow: hidden; white-space: nowrap; position: relative; padding: 40px 0; background: #fff; border-y: 1px solid rgba(0,0,0,0.05); }
+        .marquee-content { display: inline-flex; animation: scroll 50s linear infinite; align-items: center; }
+        .marquee-item { margin: 0 40px; opacity: 0.5; filter: grayscale(100%); transition: 0.4s; font-size: 1.4rem; font-weight: 700; color: #333; }
+        .marquee-item:hover { opacity: 1; filter: grayscale(0%); }
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(100%); } }
+
+        /* --- Comparison Table --- */
+        .comparison-table td, .comparison-table th { padding: 20px; border-bottom: 1px solid #eee; text-align: right; }
+        .comparison-table th { background: #f9f9f9; font-weight: 700; color: var(--ova-dark); }
+        .check-yes { color: #2D5A43; font-weight: 800; }
+        .check-no { color: #E53E3E; font-weight: 800; }
+
+        /* --- Buttons --- */
+        .btn-luxury {
+            background: var(--ova-dark); color: white;
+            padding: 20px 45px; font-size: 12px; font-weight: 700;
+            text-transform: uppercase; letter-spacing: 2px;
+            transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            display: inline-block;
+        }
+        .btn-luxury:hover { transform: translateY(-5px); background: #000; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+        .section-padding { padding: 120px 24px; }
+        @media (min-width: 1024px) { .section-padding { padding: 160px 100px; } }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="py-5 px-6 lg:px-16">
+        <div class="max-w-[1600px] mx-auto flex justify-between items-center">
+            <a href="https://ova.eco" class="w-28 lg:w-36">
+                <img src="https://i.ibb.co/8DQRZjc4/Add-a-heading-20260129-214744-0000.png" alt="OVA Logo">
+            </a>
+            
+            <nav class="hidden lg:flex gap-12 text-center">
+                <a href="#impact" class="text-[11px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition">فلسفة الأثر</a>
+                <a href="#comparison" class="text-[11px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition">المقارنة التقنية</a>
+                <a href="#tech" class="text-[11px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition">تكنولوجيا الكاسافا</a>
+                <a href="#trust" class="text-[11px] font-bold uppercase tracking-widest text-gray-400 hover:text-black transition">الشركاء</a>
+            </nav>
+
+            <a href="https://ova.eco" class="btn-luxury py-3 px-8 text-[10px]">المتجر الإلكتروني</a>
+        </div>
+    </header>
+
+    <!-- Hero Section: Optimized for Desktop Density -->
+    <section class="hero-section">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div data-aos="fade-up" data-aos-duration="1500">
+                    <h1 class="mega-title">#ImNotPlastic</h1>
+                    <p class="text-xl lg:text-3xl font-light text-gray-400 mt-8 leading-relaxed">
+                        نحن لا نبيع المواد، بل نُعيد <b>هندسة الأثر.</b> OVA هي استجابة سعودية تقنية لأزمة التلوث العالمية، نستخدم ذكاء الطبيعة لخلق استمرارية واعية.
+                    </p>
+                    <div class="mt-12 flex gap-6">
+                        <a href="https://ova.eco" class="btn-luxury">تسوق الآن عبر الموقع</a>
+                        <a href="#impact" class="flex items-center gap-3 text-xs font-bold uppercase tracking-widest group">
+                            قصة الأثر <span class="group-hover:translate-x-2 transition-transform">→</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden lg:block relative" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80" class="rounded-[40px] shadow-2xl w-full h-[600px] object-cover">
+                    <div class="absolute -bottom-10 -right-10 bg-white p-12 rounded-3xl shadow-xl max-w-sm">
+                        <p class="text-3xl font-bold text-teal-600">0%</p>
+                        <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mt-2">سموم كيميائية متبقية في التربة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: The Impact Philosophy -->
+    <section id="impact" class="section-padding bg-white">
+        <div class="container mx-auto">
+            <div class="max-w-4xl mb-24">
+                <span class="text-teal-600 font-bold tracking-[0.5em] text-[10px] uppercase mb-6 block">Our Mission</span>
+                <h2 class="text-5xl lg:text-7xl font-bold tracking-tighter leading-tight">كل قطعة بلاستيك صُنعت لا تزال موجودة.</h2>
+                <p class="text-xl text-gray-500 leading-relaxed mt-10">
+                    في OVA، نرفض فكرة "البقاء الأبدي" للمواد الضارة. تكنولوجيا نشا الكاسافا لدينا تضمن رحيل المنتج بسلام؛ حيث يتحلل تماماً في التربة خلال 120 يوماً فقط، ليتحول إلى سماد عضوي يغذي الأرض بدلاً من خنقها.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-4 gap-1 border-t border-gray-100">
+                <div class="p-12 bg-stone-50" data-aos="fade-up">
+                    <span class="text-4xl font-bold block mb-4 text-teal-600">80°C</span>
+                    <p class="text-xs font-bold uppercase tracking-widest text-gray-400">درجة الحرارة التي تذوب فيها أكياسنا بالكامل في الماء</p>
+                </div>
+                <div class="p-12 bg-stone-50" data-aos="fade-up" data-aos-delay="100">
+                    <span class="text-4xl font-bold block mb-4 text-teal-600">Low OTR</span>
+                    <p class="text-xs font-bold uppercase tracking-widest text-gray-400">حماية فائقة للأغذية عبر عزل الأكسجين بكفاءة عالية</p>
+                </div>
+                <div class="p-12 bg-stone-50" data-aos="fade-up" data-aos-delay="200">
+                    <span class="text-4xl font-bold block mb-4 text-teal-600">Non-Toxic</span>
+                    <p class="text-xs font-bold uppercase tracking-widest text-gray-400">آمنة للاستهلاك من قبل الكائنات الحية والمجهرية</p>
+                </div>
+                <div class="p-12 bg-stone-50" data-aos="fade-up" data-aos-delay="300">
+                    <span class="text-4xl font-bold block mb-4 text-teal-600">2030</span>
+                    <p class="text-xs font-bold uppercase tracking-widest text-gray-400">شريك استراتيجي في تحقيق مستهدفات السعودية الخضراء</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Technical Comparison (The Proof) -->
+    <section id="comparison" class="section-padding bg-stone-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl font-bold tracking-tighter">المقارنة التقنية: لماذا OVA؟</h2>
+                <p class="text-gray-400 mt-6 max-w-2xl mx-auto">عندما نتحدث عن الاستدامة الصادقة، الأرقام والنتائج هي التي تتحدث.</p>
+            </div>
+            
+            <div class="max-w-5xl mx-auto bg-white rounded-[40px] shadow-sm overflow-hidden" data-aos="fade-up">
+                <table class="w-full comparison-table text-sm lg:text-base">
+                    <thead>
+                        <tr>
+                            <th>المعيار</th>
+                            <th>منتجات OVA (الكاسافا)</th>
+                            <th>البلاستيك التقليدي</th>
+                            <th>الورق العادي</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="font-bold">المصدر الأساسي</td>
+                            <td>نباتي (نشا الكاسافا)</td>
+                            <td>وقود أحفوري (نفط)</td>
+                            <td>أشجار (غابات)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">فترة التحلل</td>
+                            <td class="check-yes">3 - 4 أشهر</td>
+                            <td class="check-no">500 - 1000 سنة</td>
+                            <td>2 - 5 أشهر</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">ميكروبلاستيك</td>
+                            <td class="check-yes">صفر</td>
+                            <td class="check-no">مرتفع جداً</td>
+                            <td class="check-yes">صفر</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">القوة والمتانة</td>
+                            <td class="check-yes">عالية جداً (Low OTR)</td>
+                            <td class="check-yes">عالية</td>
+                            <td class="check-no">منخفضة (يتمزق)</td>
+                        </tr>
+                        <tr>
+                            <td class="font-bold">آمن للأغذية</td>
+                            <td class="check-yes">نعم (معتمد)</td>
+                            <td class="check-no">يحتوي مواد كيميائية</td>
+                            <td class="check-yes">نعم</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Trust & Social Proof (FIXED) -->
+    <section id="trust" class="py-32 bg-white">
+        <div class="container mx-auto px-6 mb-20 text-center">
+            <span class="text-teal-600 font-bold tracking-widest text-[10px] uppercase mb-4 block">Proven Excellence</span>
+            <h2 class="text-5xl font-bold tracking-tighter">نخبة الشركاء والجهات المعتمدة</h2>
+        </div>
+        
+        <div class="marquee" dir="ltr">
+            <div class="marquee-content">
+                <div class="marquee-item">RITZ-CARLTON</div>
+                <div class="marquee-item">ST. REGIS</div>
+                <div class="marquee-item">HILTON</div>
+                <div class="marquee-item">RADISSON COLLECTION</div>
+                <div class="marquee-item">وزارة الرياضة</div>
+                <div class="marquee-item">خطوة جمل</div>
+                <div class="marquee-item">ISO 14001</div>
+                <div class="marquee-item">B-CORP CERTIFIED</div>
+                <div class="marquee-item">iF DESIGN AWARD</div>
+                <div class="marquee-item">FSC APPROVED</div>
+                <!-- Repeat for infinite loop -->
+                <div class="marquee-item">RITZ-CARLTON</div>
+                <div class="marquee-item">ST. REGIS</div>
+                <div class="marquee-item">HILTON</div>
+                <div class="marquee-item">وزارة الرياضة</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: Detailed & Professional -->
+    <footer class="bg-[#0A1A16] text-white pt-32 pb-12 px-6 lg:px-20">
+        <div class="container mx-auto">
+            <div class="grid lg:grid-cols-4 gap-32 mb-32">
+                <div class="col-span-1 lg:col-span-2">
+                    <img src="https://i.ibb.co/8DQRZjc4/Add-a-heading-20260129-214744-0000.png" alt="OVA" class="h-20 mb-12 brightness-0 invert">
+                    <p class="text-2xl font-light text-gray-400 max-w-lg leading-relaxed">
+                        نحن لا نبيع الأكياس، نحن نبيع "المستقبل". انضم إلينا في رحلة تحويل الرياض إلى عاصمة الاستدامة العالمية. <br><br><b>Impact that Lives On.</b>
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.4em] mb-12 text-teal-400">Direct Inquiries</h5>
+                    <div class="space-y-8">
+                        <a href="tel:+966583000068" class="block text-2xl font-bold hover:text-teal-400 transition tracking-widest">+966 583 000 068</a>
+                        <a href="mailto:info@ovapac.com" class="block text-lg font-light hover:text-teal-400 transition underline underline-offset-8">info@ovapac.com</a>
+                        <p class="text-gray-500 leading-loose text-sm font-light mt-10">
+                            برج مزايا، مكتب رقم 901، <br>طريق العليا، الرياض، <br>المملكة العربية السعودية
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-bold uppercase tracking-[0.4em] mb-12 text-teal-400">Navigation</h5>
+                    <ul class="flex flex-col gap-6 text-[11px] font-bold uppercase tracking-widest">
+                        <li><a href="https://ova.eco" class="hover:text-teal-400 transition">Online Store</a></li>
+                        <li><a href="https://ova.eco" class="hover:text-teal-400 transition">Sustainability Report</a></li>
+                        <li><a href="https://ova.eco" class="hover:text-teal-400 transition">Our Impact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-[10px] font-bold uppercase tracking-[0.4em] text-gray-600">
+                <div>© 2026 OVAPAC SOLUTIONS | BY GREEN RUYA LLC</div>
+                <div class="flex gap-10">
+                    <a href="https://ova.eco" class="hover:text-white transition">Instagram</a>
+                    <a href="https://ova.eco" class="hover:text-white transition">LinkedIn</a>
+                    <a href="https://ova.eco" class="hover:text-white transition">Twitter / X</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true, easing: 'ease-out-quad' });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 80) {
+                header.style.padding = '12px 40px';
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 10px 40px rgba(0,0,0,0.02)';
+            } else {
+                header.style.padding = '24px 64px';
+                header.style.background = 'rgba(255, 255, 255, 0.9)';
+                header.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+      </html>
